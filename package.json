@@ -1,0 +1,21 @@
+{
+  "name": "gemos-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gemos Hub website",
+  "scripts": {
+    "dev": "concurrently -k -n api,client \"npm --prefix server start\" \"npm --prefix client run dev\"",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "htmlparser2": "^12.0.0",
+    "mongodb": "^7.10.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
